@@ -12,7 +12,7 @@ Universal **open-source** AI editing toolkit for **Claude, ChatGPT Free, Gemini,
 
 Works as a **Claude Skill**, optional **MCP server**, **CLI**, **ParamEdit Protocol (PEP)** JSON engine, and a **local React + FastAPI** web app with a **Universal Prompt Bridge** for free chatbots.
 
-Developed by **[Param Web Solutions](https://github.com/GautamChourdia17)** · GitHub: [`paramgautamai-sys/paramedit`](https://github.com/https://github.com/GautamChourdia17/paramedit) · Version **1.1.0**
+Developed by **[Param Web Solutions](https://github.com/GautamChourdia17)** · GitHub: [`GautamChourdia17`](https://github.com/https://github.com/GautamChourdia17/paramedit) · Version **1.1.0**
 
 > Files stay on your machine. No paid ChatGPT Plus / Claude Pro / API subscription is required for Free chatbot mode. ParamEdit does **not** automate unofficial ChatGPT endpoints or extract session cookies.
 
