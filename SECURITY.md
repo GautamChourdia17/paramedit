@@ -9,7 +9,7 @@
 ## Reporting a vulnerability
 
 Email security concerns related to ParamEdit to the maintainers via the GitHub repository
-[GautamChourdia17/paramedit](https://github.com/GautamChourdia17/paramedit) private security advisory flow.
+[paramgautamai-sys/paramedit](https://github.com/paramgautamai-sys/paramedit) private security advisory flow.
 
 Please include:
 

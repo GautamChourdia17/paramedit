@@ -5,7 +5,7 @@ Thanks for helping improve **ParamEdit** by Param Web Solutions.
 ## Development setup
 
 ```bash
-git clone https://github.com/GautamChourdia17/paramedit.git
+git clone https://github.com/paramgautamai-sys/paramedit.git
 cd paramedit
 python -m venv .venv
 source .venv/bin/activate  # Windows: .venv\Scripts\activate

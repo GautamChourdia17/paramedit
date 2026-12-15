@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/GautamChourdia17/paramedit/protocol/schema.json",
+  "$id": "https://github.com/paramgautamai-sys/paramedit/protocol/schema.json",
   "title": "ParamEdit Protocol (PEP)",
   "description": "Standardized JSON instructions for ParamEdit. AI assistants must emit only this schema. No shell commands, no arbitrary code, no path escape.",
   "type": "object",

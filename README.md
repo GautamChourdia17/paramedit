@@ -2,7 +2,7 @@
 
 **One Skill. Unlimited Editing.**
 
-[![CI](https://github.com/GautamChourdia17/paramedit/actions/workflows/ci.yml/badge.svg)](https://github.com/GautamChourdia17/paramedit/actions/workflows/ci.yml)
+[![CI](https://github.com/paramgautamai-sys/paramedit/actions/workflows/ci.yml/badge.svg)](https://github.com/paramgautamai-sys/paramedit/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![MCP](https://img.shields.io/badge/MCP-optional-green.svg)](references/mcp.md)
@@ -12,7 +12,7 @@ Universal **open-source** AI editing toolkit for **Claude, ChatGPT Free, Gemini,
 
 Works as a **Claude Skill**, optional **MCP server**, **CLI**, **ParamEdit Protocol (PEP)** JSON engine, and a **local React + FastAPI** web app with a **Universal Prompt Bridge** for free chatbots.
 
-Developed by **[Param Web Solutions](https://github.com/GautamChourdia17)** · GitHub: [`GautamChourdia17/paramedit`](https://github.com/GautamChourdia17/paramedit) · Version **1.1.0**
+Developed by **[Param Web Solutions](https://github.com/paramgautamai-sys)** · GitHub: [`paramgautamai-sys/paramedit`](https://github.com/paramgautamai-sys/paramedit) · Version **1.1.0**
 
 > Files stay on your machine. No paid ChatGPT Plus / Claude Pro / API subscription is required for Free chatbot mode. ParamEdit does **not** automate unofficial ChatGPT endpoints or extract session cookies.
 

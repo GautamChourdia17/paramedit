@@ -87,11 +87,11 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/GautamChourdia17/paramedit"
-Documentation = "https://github.com/GautamChourdia17/paramedit#readme"
-Repository = "https://github.com/GautamChourdia17/paramedit"
-Issues = "https://github.com/GautamChourdia17/paramedit/issues"
-Changelog = "https://github.com/GautamChourdia17/paramedit/blob/main/CHANGELOG.md"
+Homepage = "https://github.com/paramgautamai-sys/paramedit"
+Documentation = "https://github.com/paramgautamai-sys/paramedit#readme"
+Repository = "https://github.com/paramgautamai-sys/paramedit"
+Issues = "https://github.com/paramgautamai-sys/paramedit/issues"
+Changelog = "https://github.com/paramgautamai-sys/paramedit/blob/main/CHANGELOG.md"
 
 [project.scripts]
 paramedit = "paramedit.cli:main"

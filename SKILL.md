@@ -16,7 +16,7 @@ compatibility: >-
 metadata:
   author: Param Web Solutions
   version: "1.1.0"
-  github: GautamChourdia17/paramedit
+  github: paramgautamai-sys/paramedit
   tagline: One Skill. Unlimited Editing.
 ---
 
