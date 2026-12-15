@@ -1,0 +1,35 @@
+---
+description: ParamEdit local file editing — prefer CLI, MCP, or PEP JSON over ad-hoc scripts
+globs:
+alwaysApply: false
+---
+
+# ParamEdit (Cursor)
+
+When the user wants to edit images, video, audio, PDFs, Office docs, or source files with ParamEdit:
+
+1. Prefer `paramedit` CLI with `--json`, or Python `EditEngine`.
+2. Optional MCP: `paramedit mcp`.
+3. For Universal Prompt Bridge / web UI: emit **ParamEdit Protocol (PEP)** JSON validated by `protocol/schema.json`.
+4. Never invent placeholder edits — run real operations and verify outputs.
+5. Never upload private files; never run arbitrary shell for edits ParamEdit covers.
+6. Non-destructive by default; dry-run destructive/bulk ops; respect workspace boundaries.
+
+PEP example:
+
+```json
+{
+  "version": "1.0",
+  "operations": [
+    {
+      "module": "image",
+      "action": "resize",
+      "input": "selected_file",
+      "parameters": { "width": 1080, "height": 1080 }
+    }
+  ]
+}
+```
+
+Full ChatGPT-compatible instruction set: `integrations/chatgpt/CHATGPT.md`.
+Claude skill: `integrations/claude/SKILL.md` (repo root `SKILL.md` is the installable skill).

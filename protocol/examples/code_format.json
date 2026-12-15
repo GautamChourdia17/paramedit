@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "meta": {
+    "summary": "Format a source file"
+  },
+  "options": {
+    "overwrite": false,
+    "backup": true
+  },
+  "operations": [
+    {
+      "module": "code",
+      "action": "format",
+      "input": "selected_file",
+      "parameters": {}
+    }
+  ]
+}

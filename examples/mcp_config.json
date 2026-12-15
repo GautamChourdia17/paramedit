@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "paramedit": {
+      "command": "paramedit",
+      "args": ["mcp"],
+      "env": {}
+    }
+  }
+}

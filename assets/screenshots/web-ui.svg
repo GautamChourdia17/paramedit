@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720" viewBox="0 0 1280 720" role="img" aria-label="ParamEdit web UI screenshot mock">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0e1114"/>
+      <stop offset="55%" stop-color="#161b20"/>
+      <stop offset="100%" stop-color="#101820"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1a2229"/>
+      <stop offset="100%" stop-color="#141a1f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1280" height="720" fill="#0e1114"/>
+  <circle cx="180" cy="-40" r="320" fill="#2dd4bf" opacity="0.12"/>
+  <circle cx="1180" cy="80" r="260" fill="#ffffff" opacity="0.04"/>
+  <text x="64" y="78" fill="#eef2f6" font-family="Outfit, Helvetica, Arial, sans-serif" font-size="42" font-weight="700">ParamEdit</text>
+  <text x="64" y="112" fill="#9aa5b1" font-family="Outfit, Helvetica, Arial, sans-serif" font-size="18">One Skill. Unlimited Editing. · Param Web Solutions</text>
+  <rect x="64" y="150" width="560" height="500" rx="18" fill="url(#panel)" stroke="#2a333c"/>
+  <rect x="656" y="150" width="560" height="500" rx="18" fill="url(#panel)" stroke="#2a333c"/>
+  <rect x="96" y="190" width="496" height="160" rx="12" fill="#0f766e" opacity="0.18" stroke="#2dd4bf" stroke-dasharray="6 6"/>
+  <text x="344" y="270" text-anchor="middle" fill="#eef2f6" font-family="Outfit, Helvetica, Arial, sans-serif" font-size="20">Drop a file · local workspace</text>
+  <rect x="96" y="380" width="230" height="140" rx="10" fill="#1e252c"/>
+  <rect x="362" y="380" width="230" height="140" rx="10" fill="#1e252c"/>
+  <text x="120" y="410" fill="#9aa5b1" font-family="IBM Plex Mono, monospace" font-size="12">Before</text>
+  <text x="386" y="410" fill="#9aa5b1" font-family="IBM Plex Mono, monospace" font-size="12">After</text>
+  <text x="688" y="200" fill="#eef2f6" font-family="Outfit, Helvetica, Arial, sans-serif" font-size="18" font-weight="600">AI assistant · ChatGPT Free</text>
+  <rect x="688" y="230" width="110" height="32" rx="16" fill="#2dd4bf" opacity="0.25" stroke="#2dd4bf"/>
+  <rect x="810" y="230" width="90" height="32" rx="16" fill="#1e252c"/>
+  <rect x="910" y="230" width="90" height="32" rx="16" fill="#1e252c"/>
+  <rect x="688" y="290" width="496" height="100" rx="10" fill="#0e1114" stroke="#2a333c"/>
+  <text x="708" y="330" fill="#9aa5b1" font-family="Outfit, Helvetica, Arial, sans-serif" font-size="16">Resize to 1080×1080 and watermark</text>
+  <rect x="688" y="420" width="160" height="40" rx="20" fill="#2dd4bf"/>
+  <text x="768" y="445" text-anchor="middle" fill="#04110f" font-family="Outfit, Helvetica, Arial, sans-serif" font-size="14" font-weight="700">Copy AI prompt</text>
+  <rect x="860" y="420" width="140" height="40" rx="20" fill="#1e252c" stroke="#2a333c"/>
+  <text x="930" y="445" text-anchor="middle" fill="#eef2f6" font-family="Outfit, Helvetica, Arial, sans-serif" font-size="14">Validate</text>
+  <rect x="1010" y="420" width="140" height="40" rx="20" fill="#1e252c" stroke="#2a333c"/>
+  <text x="1080" y="445" text-anchor="middle" fill="#eef2f6" font-family="Outfit, Helvetica, Arial, sans-serif" font-size="14">Execute</text>
+  <text x="688" y="520" fill="#47cd89" font-family="IBM Plex Mono, monospace" font-size="13">Valid PEP · dry-run OK · no API key required</text>
+  <text x="64" y="690" fill="#5c6570" font-family="Outfit, Helvetica, Arial, sans-serif" font-size="14">Local-only · Telemetry off · MIT · Universal Prompt Bridge</text>
+</svg>

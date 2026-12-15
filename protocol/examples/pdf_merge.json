@@ -1,0 +1,18 @@
+{
+  "version": "1.0",
+  "meta": {
+    "summary": "Merge two PDFs into one"
+  },
+  "options": {
+    "overwrite": false
+  },
+  "operations": [
+    {
+      "module": "pdf",
+      "action": "merge",
+      "input": ["a.pdf", "b.pdf"],
+      "output": "merged.pdf",
+      "parameters": {}
+    }
+  ]
+}

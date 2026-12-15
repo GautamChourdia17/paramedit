@@ -1,0 +1,34 @@
+{
+  "version": "1.0",
+  "meta": {
+    "assistant": "claude",
+    "summary": "Resize, compress, then watermark an image"
+  },
+  "options": {
+    "overwrite": false,
+    "backup": true
+  },
+  "operations": [
+    {
+      "id": "resize",
+      "module": "image",
+      "action": "resize",
+      "input": "selected_file",
+      "parameters": { "width": 1280, "height": 720 }
+    },
+    {
+      "id": "compress",
+      "module": "image",
+      "action": "compress",
+      "input": "selected_file",
+      "parameters": { "quality": 80 }
+    },
+    {
+      "id": "watermark",
+      "module": "image",
+      "action": "watermark",
+      "input": "selected_file",
+      "parameters": { "text": "ParamEdit" }
+    }
+  ]
+}

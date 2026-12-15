@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.coverage
+coverage.xml
+htmlcov/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.tox/
+.nox/
+
+# ParamEdit runtime
+.paramedit/
+*.tmp_wave.wav
+.paramedit_concat.txt
+.paramedit_audio_concat.txt
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Test artifacts
+tests/artifacts/
+
+# Web / Node
+web/frontend/node_modules/
+web/frontend/dist/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Local web settings / secrets (never commit)
+secrets.json
+*.pem
+*.key
+credentials.json

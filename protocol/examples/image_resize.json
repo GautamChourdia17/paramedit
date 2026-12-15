@@ -1,0 +1,24 @@
+{
+  "version": "1.0",
+  "meta": {
+    "assistant": "chatgpt",
+    "summary": "Resize the selected image to 1080x1080"
+  },
+  "options": {
+    "dry_run": false,
+    "overwrite": false,
+    "backup": true
+  },
+  "operations": [
+    {
+      "id": "op1",
+      "module": "image",
+      "action": "resize",
+      "input": "selected_file",
+      "parameters": {
+        "width": 1080,
+        "height": 1080
+      }
+    }
+  ]
+}
