@@ -2,7 +2,7 @@
 
 **One Skill. Unlimited Editing.**
 
-[![CI](https://github.com/paramgautamai-sys/paramedit/actions/workflows/ci.yml/badge.svg)](https://github.com/paramgautamai-sys/paramedit/actions/workflows/ci.yml)
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![MCP](https://img.shields.io/badge/MCP-optional-green.svg)](references/mcp.md)
